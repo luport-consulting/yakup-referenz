@@ -37,3 +37,4 @@ figcaption{font-size:12px;line-height:1.5;color:var(--ink-faint);margin-top:8px}
 .cta{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 22px;border-radius:10px;font-weight:700;font-size:14px;letter-spacing:.04em;text-decoration:none;border:0;color:#04130c;background:var(--neon);box-shadow:0 0 30px -6px var(--neon);transition:box-shadow .3s,transform .3s}
 .cta:hover{color:#04130c;transform:translateY(-2px);box-shadow:0 0 42px 0 var(--neon)}
 .series .phone{max-width:240px;justify-self:center}
+.cta-row{margin:26px 0 8px}
